@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: MIT
 """Write the one-line 2027 Bitcoin and AI-agent forecast to /output/entry.txt.
 
-Survivor: one next MCP call settling in Bitcoin on lnbtc, the x402 exact
-Lightning spec merged September 23, 2026 (see evidence.md duel).
+Survivor: one next MCP call settling in Bitcoin on lnbtc (the x402 exact
+Lightning scheme), merged September 23, 2026. Revised after the spoken pass:
+"next MCP call" keeps one checkable unit and reads in a single breath.
 """
 import pathlib
 
